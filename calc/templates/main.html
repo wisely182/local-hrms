@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:rgb(245, 245, 245);
+            padding: 20px;
+        }
+        h1 {
+            color:rgb(163, 49, 49);
+            text-align: center;
+
+        }
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+        a {
+            color:rgb(14, 35, 49);
+        }
+    </style>
+</head>
+<body>
+    {% include 'navbar.html'%}
+
+    {% block content %}
+
+    
+    {% endblock %}
+
+</body>
+</html>
+

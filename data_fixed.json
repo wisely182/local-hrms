@@ -1,0 +1,1134 @@
+﻿[
+{
+    "model": "travello.destination",
+    "pk": 1,
+    "fields": {
+        "name": "Mumbai",
+        "img": "pics/mumbai_cBfGTK3.jpeg",
+        "desc": "\"Mumbai, the city that never sleeps, is IndiaÃ†s financial and film capital. With its iconic Marine Drive, Gateway of India, and lively nightlife, itÃ†s a place where dreams come alive.\"",
+        "price": 750,
+        "offer": true
+    }
+},
+{
+    "model": "travello.destination",
+    "pk": 2,
+    "fields": {
+        "name": "Delhi",
+        "img": "pics/delhi_LgbLCjg.jpeg",
+        "desc": "\"Delhi is the heart of India, blending ancient history with modern vibrance. From majestic monuments like the Red Fort to bustling markets and street food, the city is full of culture and energy.\"",
+        "price": 800,
+        "offer": false
+    }
+},
+{
+    "model": "travello.destination",
+    "pk": 3,
+    "fields": {
+        "name": "Goa",
+        "img": "pics/goa_KLtly8w.jpeg",
+        "desc": "Ã´Goa is IndiaÃ†s tropical paradise, famous for its golden beaches, vibrant nightlife, and Portuguese heritage. A perfect mix of relaxation and adventure awaits you here.Ã¶",
+        "price": 1190,
+        "offer": true
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "travello",
+        "model": "destination"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "admin",
+        "model": "logentry"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "permission"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "group"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "user"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "contenttypes",
+        "model": "contenttype"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "sessions",
+        "model": "session"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "calc",
+        "model": "room"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "calc",
+        "model": "topic"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "calc",
+        "model": "message"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "egguwuhig6nhlr7gasjeqzegi9i4p189",
+    "fields": {
+        "session_data": ".eJxVjDsOwjAQBe_iGll28JeSnjNYu-sVDiBbipMKcXcSKUXSzsx7X5FgmUtaOk9pzOImtLgcGQK9uW4iv6A-m6RW52lEuSVyt10-WubPfW9PBwV6WdcxZAYkpSkQWucdoLI-hsExGIXXyMiDiWGlAMQACtlpJDTojbFB_P4Bwziz:1uqla8:eU3TmwMddf15rRw-5yYxex6fO4irdK001Fa8LlQwTUo",
+        "expire_date": "2025-09-09T04:46:52.495Z"
+    }
+},
+{
+    "model": "calc.topic",
+    "pk": 1,
+    "fields": {
+        "name": "Training period"
+    }
+},
+{
+    "model": "calc.topic",
+    "pk": 2,
+    "fields": {
+        "name": "Generic H2 (Embedded)"
+    }
+},
+{
+    "model": "calc.topic",
+    "pk": 3,
+    "fields": {
+        "name": "100 DAYS OF CODING"
+    }
+},
+{
+    "model": "calc.topic",
+    "pk": 4,
+    "fields": {
+        "name": "sonus training"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add destination",
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "codename": "add_destination"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change destination",
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "codename": "change_destination"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete destination",
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "codename": "delete_destination"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view destination",
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "codename": "view_destination"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "add_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "change_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "delete_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "view_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "add_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "change_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "delete_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "view_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "add_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "change_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "delete_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "view_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "add_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "change_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "delete_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "view_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "add_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "change_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "delete_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "view_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "add_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "change_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "delete_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "view_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add room",
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "codename": "add_room"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change room",
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "codename": "change_room"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete room",
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "codename": "delete_room"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view room",
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "codename": "view_room"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add topic",
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "codename": "add_topic"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change topic",
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "codename": "change_topic"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete topic",
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "codename": "delete_topic"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view topic",
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "codename": "view_topic"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add message",
+        "content_type": [
+            "calc",
+            "message"
+        ],
+        "codename": "add_message"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change message",
+        "content_type": [
+            "calc",
+            "message"
+        ],
+        "codename": "change_message"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete message",
+        "content_type": [
+            "calc",
+            "message"
+        ],
+        "codename": "delete_message"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view message",
+        "content_type": [
+            "calc",
+            "message"
+        ],
+        "codename": "view_message"
+    }
+},
+{
+    "model": "auth.group",
+    "fields": {
+        "name": "Training period",
+        "permissions": [
+            [
+                "add_topic",
+                "calc",
+                "topic"
+            ]
+        ]
+    }
+},
+{
+    "model": "auth.group",
+    "fields": {
+        "name": "Generic H2 (Embedded)",
+        "permissions": [
+            [
+                "add_room",
+                "calc",
+                "room"
+            ],
+            [
+                "delete_room",
+                "calc",
+                "room"
+            ]
+        ]
+    }
+},
+{
+    "model": "auth.group",
+    "fields": {
+        "name": "100 DAYS OF CODING",
+        "permissions": [
+            [
+                "change_group",
+                "auth",
+                "group"
+            ],
+            [
+                "delete_group",
+                "auth",
+                "group"
+            ]
+        ]
+    }
+},
+{
+    "model": "auth.group",
+    "fields": {
+        "name": "sonus training",
+        "permissions": [
+            [
+                "delete_group",
+                "auth",
+                "group"
+            ],
+            [
+                "change_permission",
+                "auth",
+                "permission"
+            ]
+        ]
+    }
+},
+{
+    "model": "auth.group",
+    "fields": {
+        "name": "Moderators",
+        "permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$1TYoxqGfCHKOfKg6Vgkld4$1pIpGur9NivS5HHwopFNUhpMsvkKf4PYj1gPM1ESIcs=",
+        "last_login": "2025-08-26T04:46:52.488Z",
+        "is_superuser": true,
+        "username": "wisely",
+        "first_name": "",
+        "last_name": "",
+        "email": "wiselymurari0007@gmail.com",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2025-08-19T05:42:28.332Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$HfeDmKnRhSGDvZe00zl8Wi$hV4o5zfOGHC0uSI2i1LburldrK+uEm76x9/ckmllshk=",
+        "last_login": "2025-08-21T08:02:56.486Z",
+        "is_superuser": false,
+        "username": "rajubabu",
+        "first_name": "raju",
+        "last_name": "babu",
+        "email": "rajubabu@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-08-20T06:32:25.412Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$lEg0b9qX1itVlMDf3bWuPc$HaEE7Gl4uirHTQ6l5rM/Ot1tpZvG/E+ZkRCxkgk6giA=",
+        "last_login": "2025-08-20T06:43:59.880Z",
+        "is_superuser": false,
+        "username": "naveen b",
+        "first_name": "naveen",
+        "last_name": "babu",
+        "email": "bokkubabai@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-08-20T06:43:39.286Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$CHuEkVtYogjB1KReO4l7UA$4kMUQ/IjkERIlVJ7Ai12c7xw42CHmOZVdGW/ygdmESM=",
+        "last_login": "2025-08-20T09:15:23.944Z",
+        "is_superuser": false,
+        "username": "harishk",
+        "first_name": "harish",
+        "last_name": "kk",
+        "email": "harishk@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-08-20T09:15:08.922Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$wIsaipf9zXVvXlTXRrzvfK$f+BL4swkwgBo8oqxFsycdTdXsBo6ctlvxAq7at9HXeg=",
+        "last_login": "2025-08-26T04:41:17.145Z",
+        "is_superuser": false,
+        "username": "bava",
+        "first_name": "bokku",
+        "last_name": "bava",
+        "email": "bokkubava@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-08-26T04:39:39.235Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "calc.room",
+    "pk": 1,
+    "fields": {
+        "host": [
+            "wisely"
+        ],
+        "topic": 1,
+        "name": "Training period",
+        "description": "Lorem ipsum is a dummy text without any sense. It is a sequence of Latin words that, as they are positioned, do not form sentences with a complete sense, but give life to a test text useful to fill spaces that will subsequently be occupied from ad hoc texts composed by communication professionals.",
+        "updated": "2025-08-19T06:03:40.874Z",
+        "created": "2025-08-19T06:03:40.874Z"
+    }
+},
+{
+    "model": "calc.room",
+    "pk": 2,
+    "fields": {
+        "host": [
+            "wisely"
+        ],
+        "topic": 2,
+        "name": "Generic H2 (Embedded)",
+        "description": "t is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
+        "updated": "2025-08-19T06:18:58.378Z",
+        "created": "2025-08-19T06:18:58.378Z"
+    }
+},
+{
+    "model": "calc.room",
+    "pk": 3,
+    "fields": {
+        "host": [
+            "wisely"
+        ],
+        "topic": 3,
+        "name": "100 DAYS OF CODING",
+        "description": "t is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
+        "updated": "2025-08-19T06:19:17.231Z",
+        "created": "2025-08-19T06:19:17.231Z"
+    }
+},
+{
+    "model": "calc.room",
+    "pk": 4,
+    "fields": {
+        "host": [
+            "wisely"
+        ],
+        "topic": 4,
+        "name": "sonus training",
+        "description": "t is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
+        "updated": "2025-08-19T06:19:35.994Z",
+        "created": "2025-08-19T06:19:35.994Z"
+    }
+},
+{
+    "model": "calc.room",
+    "pk": 5,
+    "fields": {
+        "host": [
+            "bava"
+        ],
+        "topic": null,
+        "name": "Moderators",
+        "description": "Practice room for training.",
+        "updated": "2025-08-19T06:31:46Z",
+        "created": "2025-08-19T06:31:46Z"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+        "action_time": "2025-08-19T06:02:55.226Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "object_id": "1",
+        "object_repr": "Training period",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+        "action_time": "2025-08-19T06:03:40.877Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "object_id": "1",
+        "object_repr": "Room object (1)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+        "action_time": "2025-08-19T06:13:45.187Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "object_id": "1",
+        "object_repr": "Training period",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+        "action_time": "2025-08-19T06:18:03.276Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "object_id": "2",
+        "object_repr": "Generic H2 (Embedded)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+        "action_time": "2025-08-19T06:18:08.276Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "object_id": "3",
+        "object_repr": "100 DAYS OF CODING",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+        "action_time": "2025-08-19T06:18:13.780Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "topic"
+        ],
+        "object_id": "4",
+        "object_repr": "sonus training",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+        "action_time": "2025-08-19T06:18:58.380Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "object_id": "2",
+        "object_repr": "Room object (2)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+        "action_time": "2025-08-19T06:19:17.233Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "object_id": "3",
+        "object_repr": "Room object (3)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+        "action_time": "2025-08-19T06:19:35.996Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "calc",
+            "room"
+        ],
+        "object_id": "4",
+        "object_repr": "Room object (4)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+        "action_time": "2025-08-19T06:20:12.437Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "object_id": "2",
+        "object_repr": "Generic H2 (Embedded)",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+        "action_time": "2025-08-19T06:20:23.751Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "object_id": "3",
+        "object_repr": "100 DAYS OF CODING",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+        "action_time": "2025-08-19T06:20:42.668Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "object_id": "4",
+        "object_repr": "sonus training",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+        "action_time": "2025-08-21T04:29:58.385Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "1",
+        "object_repr": "Mumbai",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+        "action_time": "2025-08-21T04:30:22.136Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "2",
+        "object_repr": "Delhi",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+        "action_time": "2025-08-21T04:30:45.671Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "3",
+        "object_repr": "Goa",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+        "action_time": "2025-08-21T04:38:03.217Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "3",
+        "object_repr": "Goa",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Desc\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+        "action_time": "2025-08-21T04:38:54.234Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "2",
+        "object_repr": "Delhi",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Desc\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+        "action_time": "2025-08-21T04:39:22.841Z",
+        "user": [
+            "wisely"
+        ],
+        "content_type": [
+            "travello",
+            "destination"
+        ],
+        "object_id": "1",
+        "object_repr": "Mumbai",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Desc\"]}}]"
+    }
+}
+]
